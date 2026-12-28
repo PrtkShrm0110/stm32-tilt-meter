@@ -2,7 +2,9 @@
 
 A bare-metal C project for the STM32F407G-DISC1 Discovery board. It measures how far the board is tilted and shows the direction and angle with the four LEDs, like the bubble in a spirit level.
 
-**[Watch the demo video (28 s)](docs/demo.mp4)**: the board is tilted to all four sides, and the LED on the raised side lights up. The red LED next to the USB connector only shows that the board has power.
+https://github.com/user-attachments/assets/0af8dc10-c6a0-4491-856e-cb79cf4a53bb
+
+The board is tilted to all four sides, and the LED on the raised side lights up. The red LED next to the USB connector only shows that the board has power. The video is also stored in [docs/demo.mp4](docs/demo.mp4).
 
 The drivers write directly to the registers. The project uses no HAL and no other driver library, and needs no parts besides the board.
 
