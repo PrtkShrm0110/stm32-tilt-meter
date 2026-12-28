@@ -7,8 +7,8 @@
 /* tilt in degrees, relative to the stored zero position */
 typedef struct
 {
-	float x;	/* positive: red side is higher than green side */
-	float y;	/* positive: orange side is higher than blue side */
+	float x;	/* positive: green side is higher than red side */
+	float y;	/* positive: blue side is higher than orange side */
 }tilt_t;
 
 void tilt_reset(void);				/* restart the filter, keep the zero position */

@@ -1,6 +1,10 @@
 # Digital tilt meter on the STM32F407
 
-A bare-metal C project for the STM32F407G-DISC1 Discovery board. It measures how far the board is tilted and shows the direction and angle with the four LEDs, like an electronic spirit level.
+A bare-metal C project for the STM32F407G-DISC1 Discovery board. It measures how far the board is tilted and shows the direction and angle with the four LEDs, like the bubble in a spirit level.
+
+[![The board is tilted to all four sides, the LED on the raised side lights up](docs/demo.gif)](docs/demo.mp4)
+
+The [video](docs/demo.mp4) shows the same recording in better quality. The red LED next to the USB connector only shows that the board has power.
 
 The drivers write directly to the registers. The project uses no HAL and no other driver library, and needs no parts besides the board.
 
@@ -8,7 +12,7 @@ The drivers write directly to the registers. The project uses no HAL and no othe
 
 | Situation | Reaction |
 | --- | --- |
-| Board is tilted | The LED on the lower side gets brighter with the angle, fully on at 30° |
+| Board is tilted | The LED on the raised side gets brighter with the angle, fully on at 30° |
 | Board is level (within 1°) | All four LEDs glow dimly |
 | Blue button is pressed | The current position becomes the new zero |
 | Sensor stops answering for 200 ms | Red LED blinks, the sensor is restarted every second |
@@ -59,7 +63,7 @@ A SysTick interrupt provides a 1 ms time base. The main loop runs the measuremen
 
 ## Results
 
-The measured accuracy and run time are in the [test protocol](docs/test-protocol.md).
+The video shows the program running on the board. Accuracy and run time still have to be measured, the steps are in the [test protocol](docs/test-protocol.md).
 
 ## Known limits
 
@@ -70,4 +74,4 @@ The measured accuracy and run time are in the [test protocol](docs/test-protocol
 
 ## Third-party files
 
-STM32CubeIDE generated the startup file, linker scripts, `syscalls.c` and `sysmem.c`. STMicroelectronics' notices in these files are unchanged.
+STM32CubeIDE generated the startup file, linker script, `syscalls.c` and `sysmem.c`. STMicroelectronics' notices in these files are unchanged.

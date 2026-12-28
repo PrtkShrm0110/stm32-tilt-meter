@@ -14,10 +14,10 @@ Fill in the empty cells with values measured on the board.
 | --- | --- | --- | --- |
 | 1 | Start the program and look at `status.sensor_id` | 63 (0x3F) | |
 | 2 | Place the board on a level table and press the blue button | All four LEDs glow dimly | |
-| 3 | Lift the red side by about 10° | Only the green LED lights up | |
-| 4 | Lift the green side by about 10° | Only the red LED lights up | |
-| 5 | Lift the orange side by about 10° | Only the blue LED lights up | |
-| 6 | Lift the blue side by about 10° | Only the orange LED lights up | |
+| 3 | Lift the red side by about 10° | Only the red LED lights up | |
+| 4 | Lift the green side by about 10° | Only the green LED lights up | |
+| 5 | Lift the orange side by about 10° | Only the orange LED lights up | |
+| 6 | Lift the blue side by about 10° | Only the blue LED lights up | |
 | 7 | Tilt slowly from 0° to 30° | The LED gets brighter without steps or flicker | |
 | 8 | Hold the board at an angle and press the button | This position becomes zero, all LEDs glow dimly | |
 | 9 | Press and release the button ten times | The zero is set only when pressing, never when releasing | |

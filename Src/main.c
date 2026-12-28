@@ -1,7 +1,7 @@
 /*
  * Digital tilt meter for the STM32F407G-DISC1 Discovery board.
  *
- * Tilted:        the LED on the lower side gets brighter with the angle
+ * Tilted:        the LED on the raised side gets brighter with the angle
  * Level:         all four LEDs glow dimly
  * Blue button:   the current position becomes the zero position
  * Sensor fault:  the red LED blinks and the sensor is restarted every second
@@ -70,7 +70,7 @@ static void show_tilt(tilt_t tilt)
 		led_pwm_set_all(DIM_BRIGHTNESS);
 		return;
 	}
-#if LED_ON_LOWER_SIDE
+#if LED_ON_RAISED_SIDE
 	show_axis(tilt.x, LED_GREEN, LED_RED);
 	show_axis(tilt.y, LED_BLUE, LED_ORANGE);
 #else

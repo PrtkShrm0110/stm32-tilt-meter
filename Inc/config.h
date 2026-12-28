@@ -13,7 +13,7 @@
 #define LEVEL_TOLERANCE_DEG	1.0f		/* inside this range the board counts as level */
 #define FULL_BRIGHTNESS_DEG	30.0f		/* tilt at which an LED is fully on */
 
-#define LED_ON_LOWER_SIDE	1		/* 1: lower side lights up, 0: higher side */
+#define LED_ON_RAISED_SIDE	1		/* 1: raised side lights up, 0: lower side */
 
 #define BUTTON_DEBOUNCE_MS	30U
 
