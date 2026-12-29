@@ -63,7 +63,14 @@ A SysTick interrupt provides a 1 ms time base. The main loop runs the measuremen
 
 ## Results
 
-The video shows the program running on the board. Accuracy and run time still have to be measured, the steps are in the [test protocol](docs/test-protocol.md).
+Measured on the board with the Debug build:
+
+| Value | Result |
+| --- | --- |
+| Largest difference to a phone inclinometer, at ±10°, ±20° and ±30° | 1.0° |
+| Longest run time of one loop | 526 µs of the 10 ms available |
+
+All steps and readings are in the [test protocol](docs/test-protocol.md).
 
 ## Known limits
 
